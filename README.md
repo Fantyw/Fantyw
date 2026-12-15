@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4c1d95,100:a855f7&height=180&section=header&text=Wesley&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Focus%20%C2%B7%20Plan%20%C2%B7%20Execute&descAlignY=58&descSize=18" width="100%"/>
-
-### Construindo produtos digitais ↗
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4c1d95,100:a855f7&height=180&section=header&text=Focus%20%C2%B7%20Plan%20%C2%B7%20Execute&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&center=true&vCenter=true&width=440&lines=Aprendendo+programa%C3%A7%C3%A3o;Construindo+o+Norte+%E2%86%97;Consist%C3%AAncia+todos+os+dias)](https://git.io/typing-svg)
 
-🇧🇷 Brasil · 🎯 Metas e hábitos · 📚 12 livros em 2027
+🇧🇷 Brasil · 🎯 Metas e hábitos
 
 ---
 
