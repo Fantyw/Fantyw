@@ -12,7 +12,6 @@
 
 ↗ **Norte** — metas do semestre, hábitos e tarefas · Vercel + Supabase
 
-🛒 **Achadinhos WM** — afiliados de cozinha e organização
 
 ---
 
